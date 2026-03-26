@@ -1,0 +1,59 @@
+.con-banner {
+    background-color: #5a94cf;
+    color: #fff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.con-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 50px;
+    background-color: #ededed;
+}
+
+.con-details h3 {
+    margin-bottom: 20px;
+    color: #5695d5;
+}
+
+.con-details h5 {
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.contact-form {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input, .contact-form textarea {
+    padding: 12px;
+    border: 1px solid #abadac;
+}
+
+.submit-btn {
+    background-color: #38eed9;
+    color: #fff;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: #2ceda0;
+}
+
+@media (max-width: 768px) {
+    .con-section {
+        flex-direction: column;
+        align-items: center;
+        padding: 30px 20px;
+        gap: 40px;
+    }
+}
